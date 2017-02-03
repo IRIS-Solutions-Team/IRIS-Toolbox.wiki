@@ -1,12 +1,12 @@
-* [Overall Design](#overall-design)
-* [Novel Algorithms and Solutions](#novel-solutions)
-* [Model File Language](#model-file-language)
-* [Model Objects](#model-objects)
-* [Multivariate Time Series Analysis](#multivariate-time-series-analysis)
-* [Database and Time Series Management](#database-and-time-series-management)
-* [Reporting](#reporting)
-* [Integrated Design](#integrated-design)
-* [Third Party Software](#third-party-software)
+* [Overall Design](!overall-design)
+* [Novel Algorithms and Solutions](!novel-solutions)
+* [Model File Language](!model-file-language)
+* [Model Objects](!model-objects)
+* [Multivariate Time Series Analysis](!multivariate-time-series-analysis)
+* [Database and Time Series Management](!database-and-time-series-management)
+* [Reporting](!reporting)
+* [Integrated Design](!integrated-design)
+* [Third Party Software](!third-party-software)
 
 ##### Overall Design 
 
@@ -36,15 +36,15 @@
 ##### Model File Language
 
 * Model files only describe the model structure, not the tasks you want to perform.
-* You can use _any_ Matlab functions or you own m-file functions in  model files.
-* Two types of variables and shocks: `#transition_variables`, `#transition_shocks`, `#measurement_variables`, `#measurement_shocks`.
-* Four types of equations: `#transition_equations`, `#measurement_equations`, deterministic trend equations `#dtrend`, dynamic `#links`.
+* You can use any Matlab functions or you own m-file functions in  model files.
+* Two types of variables and shocks: `!transition_variables`, `!transition_shocks`, `!measurement_variables`, `!measurement_shocks`.
+* Four types of equations: `!transition_equations`, `!measurement_equations`, deterministic trend equations `!dtrend`, dynamic `!links`.
 * Modular structure: you can combine any number of declaration blocks and files.
 * Descriptions and labels attached to any of the variables and equations kept in the model object for future reference.
 * Control over which variables to be linearized and which variables to be log-linearized.
-* Flexible control commands: `#if`, `#switch`, `#for`, `#import`, `#export`.
+* Flexible control commands: `!if`, `!switch`, `!for`, `!import`, `!export`.
 * Steady-state reference operator: `&`.
-* Steady-state versions of equations for streamlining steady-state computation: `## `.
+* Steady-state versions of equations for streamlining steady-state computation: `!!`.
 * Loss function for computing optimal policies under discretion, `min()`, `min#()`.
 * Symbols denoting equations selected for exact non-linear mode: `=#`, `min#`.
 * Pseudo-functions for ease of equation writing: `diff`, `dot`, `difflog`, `movavg`, `movsum`, `movprod`.
