@@ -110,7 +110,7 @@
 * User-defined conditional formatting of individual table and array cells, rows, columns.
 * User-defined graphics styles.
 
-##### Examples of Integrated Design Features 
+##### Intergrated-Design
 
 * Reports handle and display tseries objects and the corresponding dates and date ranges.
 * Databases and time series are the standard inputs and outputs in model, VAR, and FAVAR simulations and forecasts.
