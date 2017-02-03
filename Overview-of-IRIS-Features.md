@@ -1,12 +1,12 @@
 * [Overall Design](#overall-design)
-* [Novel Algorithms and Solutions](#Novel-Solutions)
-* [Model File Language](#Model-File-Language)
-* [Model Objects](#Model-Objects)
-* [Multivariate Time Series Analysis](#Multivariate-Time-Series-Analysis)
-* [Database and Time Series Management](#Database and Time Series Management)
-* [Reporting](#Reporting)
-* [Integrated-Design](#Integrated-Design)
-* [Third Party Software](#Third-Party-Software)
+* [Novel Algorithms and Solutions](#novel-solutions)
+* [Model File Language](#model-file-language)
+* [Model Objects](#model-objects)
+* [Multivariate Time Series Analysis](#multivariate-time-series-analysis)
+* [Database and Time Series Management](#database-and-time-series-management)
+* [Reporting](#reporting)
+* [Integrated Design](#integrated-design)
+* [Third Party Software](#third-party-software)
 
 ##### Overall Design 
 
@@ -110,7 +110,7 @@
 * User-defined conditional formatting of individual table and array cells, rows, columns.
 * User-defined graphics styles.
 
-##### Intergrated-Design
+##### Integrated Design
 
 * Reports handle and display tseries objects and the corresponding dates and date ranges.
 * Databases and time series are the standard inputs and outputs in model, VAR, and FAVAR simulations and forecasts.
@@ -118,7 +118,7 @@
 * Autocovariance/correlation and power spectrum functions have the same structure and functionality in both model objects and VAR objects.
 * You can assign comments (text) and userdata (any kind of data) to each of the IRIS objects, using exactly the same syntax.
 
-##### Third-party Software Redistributed within IRIS 
+##### Third Party Software 
 
 * X13-ARIMA-SEATS, a seasonal adjustment program. Courtesy of the US Census Bureau.
 * KDE, a kernel smoothed density estimator. Courtesy of Z. Botev. See {{+thirdparty/kde.m}} for license.
