@@ -1,12 +1,12 @@
-* [Overall Design](!overall-design)
-* [Novel Algorithms and Solutions](!novel-solutions)
-* [Model File Language](!model-file-language)
-* [Model Objects](!model-objects)
-* [Multivariate Time Series Analysis](!multivariate-time-series-analysis)
-* [Database and Time Series Management](!database-and-time-series-management)
-* [Reporting](!reporting)
-* [Integrated Design](!integrated-design)
-* [Third Party Software](!third-party-software)
+* [Overall Design](#overall-design)
+* [Novel Algorithms and Solutions](#novel-solutions)
+* [Model File Language](#model-file-language)
+* [Model Objects](#model-objects)
+* [Multivariate Time Series Analysis](#multivariate-time-series-analysis)
+* [Database and Time Series Management](#database-and-time-series-management)
+* [Reporting](#reporting)
+* [Integrated Design](#integrated-design)
+* [Third Party Software](#third-party-software)
 
 ### Overall Design 
 
