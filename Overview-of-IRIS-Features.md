@@ -37,18 +37,18 @@
 
 * Model files only describe the model structure, not the tasks you want to perform.
 * You can use _any_ Matlab functions or you own m-file functions in  model files.
-* Two types of variables and shocks: {{#transition_variables}}, {{#transition_shocks}}, {{#measurement_variables}}, {{#measurement_shocks}}.
-* Four types of equations: {{#transition_equations}}, {{#measurement_equations}}, deterministic trend equations {{#dtrend}}, dynamic {{#links}}.
+* Two types of variables and shocks: `#transition_variables`, `#transition_shocks`, `#measurement_variables`, `#measurement_shocks`.
+* Four types of equations: `#transition_equations`, `#measurement_equations`, deterministic trend equations `#dtrend`, dynamic `#links`.
 * Modular structure: you can combine any number of declaration blocks and files.
 * Descriptions and labels attached to any of the variables and equations kept in the model object for future reference.
 * Control over which variables to be linearized and which variables to be log-linearized.
-* Flexible control commands: {{#if}}, {{#switch}}, {{#for}}, {{#import}}, {{#export}}.
-* Steady-state reference operator: {{&}}.
-* Steady-state versions of equations for streamlining steady-state computation: {{## }}.
-* Loss function for computing optimal policies under discretion, {{min()}}, {{min#()}}.
-* Symbols denoting equations selected for exact non-linear mode: {{=#}}, {{min#}}.
-* Pseudo-functions for ease of equation writing: {{diff}}, {{dot}}, {{difflog}}, {{movavg}}, {{movsum}}, {{movprod}}.
-* Loss function operators {{min}} and {{min#}}.
+* Flexible control commands: `#if`, `#switch`, `#for`, `#import`, `#export`.
+* Steady-state reference operator: `&`.
+* Steady-state versions of equations for streamlining steady-state computation: `## `.
+* Loss function for computing optimal policies under discretion, `min()`, `min#()`.
+* Symbols denoting equations selected for exact non-linear mode: `=#`, `min#`.
+* Pseudo-functions for ease of equation writing: `diff`, `dot`, `difflog`, `movavg`, `movsum`, `movprod`.
+* Loss function operators `min` and `min#`.
 * Matlab-style line and block comments.
 * Any Matlab function or your own m-file function can be used in the model code.
 * Syntax highlighting in the Matlab editor.
@@ -121,5 +121,5 @@
 ##### Third Party Software 
 
 * X13-ARIMA-SEATS, a seasonal adjustment program. Courtesy of the US Census Bureau.
-* KDE, a kernel smoothed density estimator. Courtesy of Z. Botev. See {{+thirdparty/kde.m}} for license.
-* xls2csv, a converter of Excel files. Courtesy of Christopher West. See {{thirdparty/xls2csv.js}} for license
+* KDE, a kernel smoothed density estimator. Courtesy of Z. Botev. See `+thirdparty/kde.m` for license.
+* xls2csv, a converter of Excel files. Courtesy of Christopher West. See `thirdparty/xls2csv.js` for license
