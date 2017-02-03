@@ -1,2 +1,2 @@
-[[IRIS Macroeconomi Modeling Toolbox|Home]]
+[[IRIS Macroeconomi Modeling Toolbox]]
 
