@@ -8,7 +8,7 @@
 * [Integrated Design](!integrated-design)
 * [Third Party Software](!third-party-software)
 
-##### Overall Design 
+#### Overall Design 
 
 * IRIS is a collection of objects (such as models, time series, simulation plans, databases, or VAR models) and functions.
 * Object-oriented both back-end and front-end: you write your own m-files combining standard Matlab functions and IRIS objects to perform the modeling tasks.
@@ -16,7 +16,7 @@
 * Easily extensible: with basic knowledge of Matlab programming language, you can extend IRIS functionality.
 * Glass box, not black box: everything is m-files, with clear internal structure.
 
-##### Novel Algorithms and Solutions
+#### Novel Algorithms and Solutions
 
 * Parallelized adaptive random-walk Metropolis posterior simulator.
 * Particle swarm optimizer, PSO, a global optimization method.
@@ -33,7 +33,7 @@
 * Frequency-domain calculation of the Fisher information matrix.
 * Multivariate distribution estimation using k-harmonic means
 
-##### Model File Language
+#### Model File Language
 
 * Model files only describe the model structure, not the tasks you want to perform.
 * You can use any Matlab functions or you own m-file functions in  model files.
@@ -53,7 +53,7 @@
 * Any Matlab function or your own m-file function can be used in the model code.
 * Syntax highlighting in the Matlab editor.
 
-##### Model Objects
+#### Model Objects
 
 * Simulations and forecasts with any possible combinations of anticipated or unanticipated, reduced-form or structural, hard or soft, exactly determined or underdetermined judgment.
 * Full support for balanced-growth-path models with any number of unit roots: no need to stationarize, transform, or pre-specify anything.
@@ -75,7 +75,7 @@
 * Easy and instant access to the inside of model objects.
 * User comments and any kind of user data attached to model objects.
 
-##### Multivariate Time Series Analysis
+#### Multivariate Time Series Analysis
 
 * Reduced-form and structural VARs with exogenous variables and time trends.
 * Simple panel VARs with fixed effects.
@@ -89,7 +89,7 @@
 * Easy and instant access to the inside of VAR objects.
 * User comments and any kind of user data attached to VAR objects.
 
-##### Database and Time Series Management 
+#### Database and Time Series Management 
 
 * IRIS own time series (tseries) objects supporting eight frequencies/periodicities: yearly, half-yearly, quarterly, bi-monthly, monthly, weekly, daily, and indeterminate, tailored to macroeconomic data management.
 * Support for multivariate time series (no limitation on the number of dimensions, or the size of each dimension).
@@ -103,14 +103,14 @@
 * Support for batch data processing within databases.
 * User comments and any kind of user data attached to tseries objects.
 
-##### Reporting
+#### Reporting
 
 * Both quick-report functions and command-oriented reporting system based on PDFLaTeX.
 * Reports to include tables, graphs, matrices, arrays, texts, code listings.
 * User-defined conditional formatting of individual table and array cells, rows, columns.
 * User-defined graphics styles.
 
-##### Integrated Design
+#### Integrated Design
 
 * Reports handle and display tseries objects and the corresponding dates and date ranges.
 * Databases and time series are the standard inputs and outputs in model, VAR, and FAVAR simulations and forecasts.
@@ -118,7 +118,7 @@
 * Autocovariance/correlation and power spectrum functions have the same structure and functionality in both model objects and VAR objects.
 * You can assign comments (text) and userdata (any kind of data) to each of the IRIS objects, using exactly the same syntax.
 
-##### Third Party Software 
+#### Third Party Software 
 
 * X13-ARIMA-SEATS, a seasonal adjustment program. Courtesy of the US Census Bureau.
 * KDE, a kernel smoothed density estimator. Courtesy of Z. Botev. See `+thirdparty/kde.m` for license.
