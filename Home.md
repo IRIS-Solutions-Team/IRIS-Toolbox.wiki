@@ -1,1 +1,1 @@
-Welcome to the IRIS-Toolbox wiki!
+* [[Home|IRIS Macroeconomic Modeling Toolbox]]
