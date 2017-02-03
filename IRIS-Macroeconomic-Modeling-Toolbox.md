@@ -1,1 +1,9 @@
-IRIS is
+IRIS is a free, open-source toolbox for macroeconomic modeling and forecasting in [Matlab](http://www.mathworks.com/products/matlab)®, developed by the IRIS Solutions Team since 2001. In a user-friendly command-oriented environment, IRIS integrates core modeling functions (including a flexible model file language supporting automated code creation, a variety of tools for simulation, estimation, forecasting and model diagnostics, practical techniques for judgmental adjustments, and so on) with supporting infrastructure (including time series analysis, data management, or reporting).
+
+* Check out the Overview of IRIS features
+* Download and install IRIS
+* Take a five-minute introduction to IRIS
+* Learn IRIS from its tutorials
+* Look up IRIS functions in its documentation
+* Discuss, report bugs, and submit feature requests
+* Read IRIS Knowledge Base Articles
