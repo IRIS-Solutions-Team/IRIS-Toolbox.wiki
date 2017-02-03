@@ -8,7 +8,7 @@
 * [Integrated Design](!integrated-design)
 * [Third Party Software](!third-party-software)
 
-#### Overall Design 
+### Overall Design 
 
 * IRIS is a collection of objects (such as models, time series, simulation plans, databases, or VAR models) and functions.
 * Object-oriented both back-end and front-end: you write your own m-files combining standard Matlab functions and IRIS objects to perform the modeling tasks.
