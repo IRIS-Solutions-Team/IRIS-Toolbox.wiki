@@ -1,6 +1,4 @@
-### Overview of IRIS Features
-
-* [Overall Design|#Overall]
+* [Overall Design|#Overall-Design]
 * [Novel Algorithms and Solutions](#Novel-Solutions)
 * [Model File Language](#Model-File-Language)
 * [Model Objects](#Model-Objects)
