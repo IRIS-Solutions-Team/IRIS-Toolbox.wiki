@@ -8,6 +8,7 @@
 * [Integrated Design](#integrated-design)
 * [Third Party Software](#third-party-software)
 
+----
 ### Overall Design 
 
 * IRIS is a collection of objects (such as models, time series, simulation plans, databases, or VAR models) and functions.
@@ -16,6 +17,7 @@
 * Easily extensible: with basic knowledge of Matlab programming language, you can extend IRIS functionality.
 * Glass box, not black box: everything is m-files, with clear internal structure.
 
+----
 ### Novel Algorithms and Solutions
 
 * Parallelized adaptive random-walk Metropolis posterior simulator.
@@ -33,6 +35,7 @@
 * Frequency-domain calculation of the Fisher information matrix.
 * Multivariate distribution estimation using k-harmonic means
 
+----
 ### Model File Language
 
 * Model files only describe the model structure, not the tasks you want to perform.
@@ -53,6 +56,7 @@
 * Any Matlab function or your own m-file function can be used in the model code.
 * Syntax highlighting in the Matlab editor.
 
+----
 ### Model Objects
 
 * Simulations and forecasts with any possible combinations of anticipated or unanticipated, reduced-form or structural, hard or soft, exactly determined or underdetermined judgment.
@@ -75,6 +79,7 @@
 * Easy and instant access to the inside of model objects.
 * User comments and any kind of user data attached to model objects.
 
+----
 ### Multivariate Time Series Analysis
 
 * Reduced-form and structural VARs with exogenous variables and time trends.
@@ -89,6 +94,7 @@
 * Easy and instant access to the inside of VAR objects.
 * User comments and any kind of user data attached to VAR objects.
 
+----
 ### Database and Time Series Management 
 
 * IRIS own time series (tseries) objects supporting eight frequencies/periodicities: yearly, half-yearly, quarterly, bi-monthly, monthly, weekly, daily, and indeterminate, tailored to macroeconomic data management.
@@ -103,6 +109,7 @@
 * Support for batch data processing within databases.
 * User comments and any kind of user data attached to tseries objects.
 
+----
 ### Reporting
 
 * Both quick-report functions and command-oriented reporting system based on PDFLaTeX.
@@ -110,6 +117,7 @@
 * User-defined conditional formatting of individual table and array cells, rows, columns.
 * User-defined graphics styles.
 
+----
 ### Integrated Design
 
 * Reports handle and display tseries objects and the corresponding dates and date ranges.
@@ -118,6 +126,7 @@
 * Autocovariance/correlation and power spectrum functions have the same structure and functionality in both model objects and VAR objects.
 * You can assign comments (text) and userdata (any kind of data) to each of the IRIS objects, using exactly the same syntax.
 
+----
 ### Third Party Software 
 
 * X13-ARIMA-SEATS, a seasonal adjustment program. Courtesy of the US Census Bureau.
