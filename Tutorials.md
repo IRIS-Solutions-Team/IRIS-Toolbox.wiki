@@ -46,6 +46,13 @@ VAR, SVAR, BVAR, Panel VAR, VARX, FAVAR, X12/X13, HP
 [Panel VARs]() by Jaromir Benes
 > We explain the basics of panel VAR estimation and simulation in IRIS. The tutorial highlights the differences between plain VARs and panel VARs, and methods of comparing the two.
 
+[FAVAR Forecasting]() by Troy Matheson
+> We develop a factor-augmented VAR model to forecast a large number of U.S. macroeconomic indicators.
+
+[BVAR Forecasting]() by Troy Matheson
+> We develop a VAR model to forecast a number of U.S. macroeconomic indicators, and use prior restrictions (Bayesian VAR) to deal with the overfitting problem.
+
+
 ----
 
 ### Time Series and Database Management
@@ -58,7 +65,7 @@ VAR, SVAR, BVAR, Panel VAR, VARX, FAVAR, X12/X13, HP
 > Reporting equations are an easy option how to evaluate a collection of equations in a non-simultaneous time-recursive way, i.e. equation by equation, period by period. Reporting equations can be created in three different ways: (i) as an `rpteq` object directly in an m-file or command prompt, (ii) as an `rpteq` object created by reading a separate file describing the equations, or (iii) as `!reporting_equations` in model files. This tutorial shows how to create and run reporting equations in all three ways.
 
 [Introduction to Reporting in IRIS]() by Petar Manchev
-This tutorial is an introduction to the reporting system in IRIS. It explains the report object and its basic elements, such as tables and graphs, and shows how to publish reports to PDF. Furthermore, it illustrates somewhat more sophisticated ways how to format, modify and customize the report elements.
+> This tutorial is an introduction to the reporting system in IRIS. It explains the report object and its basic elements, such as tables and graphs, and shows how to publish reports to PDF. Furthermore, it illustrates somewhat more sophisticated ways how to format, modify and customize the report elements.
 
 ----
 
