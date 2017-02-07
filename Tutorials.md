@@ -1,7 +1,5 @@
 These IRIS tutorials are collections of m-files and pdf files (created by publishing the m-files). Each tutorial usually includes its own master file: `read_me_first.m` and `read_me_first.pdf`. This is the best place to start.
 
-The tutorials are divided into the following main categories:
-
 * [Getting Started](#getting-started)
 * [General Modeling Topics](#general-modeling-topics)
 * [Model File Language and Preparser](#model-file-language-and-preparser)
