@@ -8,4 +8,5 @@ IRIS is a [free, open-source](https://github.com/IRIS-Solutions-Team/IRIS-Toolbo
 * Learn IRIS from its [[tutorials]]
 * Look up IRIS functions in its documentation
 * Discuss, report bugs, and submit feature requests
+* See [plans for next release](https://github.com/IRIS-Solutions-Team/IRIS-Toolbox/projects/1)
 * Read IRIS Knowledge Base Articles
