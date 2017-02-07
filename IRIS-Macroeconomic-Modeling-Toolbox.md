@@ -1,4 +1,4 @@
-[Download Latest Pre-Release](https://github.com/IRIS-Solutions-Team/IRIS-Toolbox/archive/Pre-Release-20170207-Beta.zip)
+> Download Latest Release | [Download Latest Pre-Release](https://github.com/IRIS-Solutions-Team/IRIS-Toolbox/archive/Pre-Release-20170207-Beta.zip)
 
 IRIS is a [free, open-source](https://github.com/IRIS-Solutions-Team/IRIS-Toolbox/blob/master/licence.txt) toolbox for macroeconomic modeling and forecasting in [Matlab](http://www.mathworks.com/products/matlab)®, developed by the IRIS Solutions Team since 2001. In a user-friendly command-oriented environment, IRIS integrates core modeling functions (including a flexible model file language supporting automated code creation, a variety of tools for simulation, estimation, forecasting and model diagnostics, practical techniques for judgmental adjustments, and so on) with supporting infrastructure (including time series analysis, data management, or reporting).
 
