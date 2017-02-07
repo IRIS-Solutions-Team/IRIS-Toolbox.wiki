@@ -13,8 +13,8 @@ The tutorials are divided into the following main categories:
 
 ### General Modeling Topics
 
-[file:Simple Sticky Price Business Cycle Model|Jaromirs_Simple_SPBC_20150527.zip] by Jaromir Benes (Latest Update 20150527) 
-:The tutorial is a collection of example files for a simple sticky-price business cycle model (SPBC). The m-files included describe a typical workflow in building and operating a small-scale DSGE models for practical policy analysis and forecasting.
+[Simple Sticky Price Business Cycle Model](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model/archive/master.zip) by Jaromir Benes
+The tutorial is a collection of example files for a simple sticky-price business cycle model (SPBC). The m-files included describe a typical workflow in building and operating a small-scale DSGE models for practical policy analysis and forecasting.
 
 {anchor:Log_Minus}[file:Log Minus Models|Jaromirs_Log_Minus_20140814.zip] by Jaromir Benes (Latest Update 20140814)
 :This tutorial shows how to construct models with variables that need to be log-linearised (because they are growing at a constant rate in steady state) but whose sign in steady state is either negative or cannot be decided ex ante (they can take either a positive or negative steady-state value).
@@ -63,4 +63,3 @@ The tutorials are divided into the following main categories:
 ----
 
 ### Other Topics
-
