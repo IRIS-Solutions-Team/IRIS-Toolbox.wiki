@@ -2,6 +2,7 @@ These IRIS tutorials are collections of m-files and pdf files (created by publis
 
 The tutorials are divided into the following main categories:
 
+* [[Getting Started|#getting-started]]
 * [[General Modeling Topics|#general-modeling-topics]]
 * [[Model File Language and Preparser|#model-file-language-and-preparser]]
 * [[Time Series Analysis and Forecasting|#time-series-analysis-and-forecasting]]
@@ -10,7 +11,11 @@ The tutorials are divided into the following main categories:
 * [[Other Topics|#other-topics]]
 
 ----
+### Getting Started
+[Getting Started with the IRIS Macroeconomic Modeling Toolbox]() by Jaromir Benes
+> Introduction to IRIS for beginners.
 
+----
 ### General Modeling Topics
 
 [Simple Sticky Price Business Cycle Model](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model/archive/master.zip) by Jaromir Benes
