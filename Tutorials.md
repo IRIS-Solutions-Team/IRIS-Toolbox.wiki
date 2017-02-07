@@ -2,13 +2,13 @@ These IRIS tutorials are collections of m-files and pdf files (created by publis
 
 The tutorials are divided into the following main categories:
 
-* [[Getting Started|#getting-started]]
-* [[General Modeling Topics|#general-modeling-topics]]
-* [[Model File Language and Preparser|#model-file-language-and-preparser]]
-* [[Time Series Analysis and Forecasting|#time-series-analysis-and-forecasting]]
-* [[Database and Time Series Management|#database-and-time-series-management]]
-* [[Reporting|#reporting]]
-* [[Other Topics|#other-topics]]
+* [Getting Started](#getting-started)
+* [General Modeling Topics](#general-modeling-topics)
+* [Model File Language and Preparser](#model-file-language-and-preparser)
+* [Time Series Analysis and Forecasting](#time-series-analysis-and-forecasting)
+* [Database and Time Series Management](#database-and-time-series-management)
+* [Reporting](#reporting)
+* [Other Topics](#other-topics)
 
 ----
 ### Getting Started
