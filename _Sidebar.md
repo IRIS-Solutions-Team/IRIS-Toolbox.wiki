@@ -1,5 +1,5 @@
 ##### [[IRIS Home|IRIS Macroeconomic Modeling Toolbox]]
-##### Download and Install
+##### [[Download and Install IRIS]]
 ##### [[Overview of IRIS Features]]
 ##### Documentation
 ##### [[Tutorials]]
