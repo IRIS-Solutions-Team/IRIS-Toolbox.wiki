@@ -40,7 +40,7 @@ These IRIS tutorials are collections of m-files and pdf files (created by publis
 ### Time Series Analysis and Forecasting
 VAR, SVAR, BVAR, Panel VAR, VARX, FAVAR, X12/X13, HP
 
-[Introduction to VAR Modeling in IRIS]()  by Jaromir Benes
+[Introduction to VAR Modeling in IRIS](https://github.com/IRIS-Solutions-Team/Tutorial-Introduction-to-VARs/archive/master.zip) by Jaromir Benes
 > The tutorial is an introduction into VAR modeling in IRIS. We prepare data, estimate a reduced-form VAR, check its properties, and assess the sampling uncertainty by bootstrapping. We then produce conditional and unconditional forecasts, and show how to identify a structural VAR (SVAR).
 
 [VARs with Sign Restrictions]() by Jaromir Benes
