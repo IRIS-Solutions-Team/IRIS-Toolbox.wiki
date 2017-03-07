@@ -38,9 +38,9 @@ Alternatively, you can put the IRIS root folder permanently on the Matlab search
 ----
 ### Syntax Highlighting
 
-You can get the IRIS model files syntax-highlighted. Syntax highlighting improves enormously the readability of the files: it helps you understand the model better, and discover typos and mistakes more quickly.
+You can get the IRIS model files syntax-highlighted. Syntax highlighting improves enormously the readability of the files: it helps you navigate through the model, and discover typos and mistakes more quickly.
 
-Add any number of extensions you want to use for model files (such as `.model` or `.iris`, there is really no limitation) to the Matlab editor. Open the menu Home - Preferences, unfold Editor/Debugger and choose Language. Make sure Matlab is selected at the top as the language. Use the Add button in the File extensions panel to associate any number of new extensions with the editor. Re-start the editor. The IRIS model files will be syntax highlighted from that moment on.
+Add any number of extensions you want to use for model files (such as `.model` or `.iris`) to the Matlab editor. Open the menu Home - Preferences, unfold Editor/Debugger and choose Language. Make sure Matlab is selected at the top as the language. Use the Add button in the File extensions panel to associate any number of new extensions with the editor. Re-start the editor. The IRIS model files will be syntax highlighted from that moment on.
 
 ----
 ### Third Party Components Redistributed with IRIS
