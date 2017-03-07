@@ -16,13 +16,13 @@
 ----
 ### Install IRIS
 
-* Step 1: Download the latest release (zip or tar) from the the [Releases](https://github.com/IRIS-Solutions-Team/IRIS-Toolbox/releases), and save it in a temporary location on your computer.
+* Step 1: Download the latest release or pre-release (available as zip or tar) from the [Releases section](https://github.com/IRIS-Solutions-Team/IRIS-Toolbox/releases), and save it in a temporary location on your computer.
 
 * Step 2: If you are going to install IRIS in a folder where an older version already resides, wipe all of the old version out first. 
 
-* Step 3: Unzip the archive file into a folder on your hard drive, such as `C:\IRIS_Tbx` or `~\IRIS_Tbx`. This folder is called the IRIS root.
+* Step 3: Unzip the archive file into a folder of your choice on your hard drive, such as `C:\IRIS_Tbx` or `~\IRIS_Tbx`. This folder is called the IRIS root.
 
-* Step 4: After installing a new version of IRIS, we recommend that you remove all older versions of IRIS from the Matlab search path, and restart Matlab.
+* Step 4: When installing a new version of IRIS, we recommend that you remove all of your older versions of IRIS from the Matlab search path, and restart Matlab.
 
 ----
 ### Get Started
