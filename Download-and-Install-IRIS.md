@@ -11,7 +11,7 @@
 
 * (Optional) [Optimization Toolbox](http://www.mathworks.com/products/optimization), a commercial Matlab toolbox used as a default option in estimation.
 
-* (Optional) LaTeX, a free typesetting system used to produce PDF reports in IRIS; we recommend [MiKTeX](http://www.miktex.org) for Windows and [MacTeX(http://tug.org/mactex/) for macOS.
+* (Optional) LaTeX, a free typesetting system used to produce PDF reports in IRIS; we recommend [MiKTeX](http://www.miktex.org) for Windows and [MacTeX](http://tug.org/mactex/) for macOS.
 
 ----
 ### Install IRIS
