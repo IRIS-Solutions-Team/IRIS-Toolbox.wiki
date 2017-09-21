@@ -4,6 +4,7 @@ IRIS is a [free, open-source](https://github.com/IRIS-Solutions-Team/IRIS-Toolbo
 
 * Check out the [[overview of IRIS features]]
 * Download and install IRIS
+* Read [release notes](https://iris-solutions-team.github.io/IRIS-Release-Notes)
 * Take a [five-minute introduction to IRIS](https://github.com/IRIS-Solutions-Team/Tutorial-Five-Minute-Introduction/wiki/IRIS-Tutorial:-Five~Minute-Introduction)
 * Learn IRIS from its [[tutorials]]
 * Look up IRIS functions in its documentation
