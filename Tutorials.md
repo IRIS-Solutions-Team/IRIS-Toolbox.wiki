@@ -16,7 +16,7 @@ These IRIS tutorials are collections of m-files and pdf files (created by publis
 ----
 ### General Modeling Topics
 
-&nbsp;[Simple Sticky Price Business Cycle Model](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model/archive/master.zip) \[[go to repo](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model)\]
+[Simple Sticky Price Business Cycle Model](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model/archive/master.zip) \[[go to repo](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model)\]
 > In this tutorial, we build a simple sticky-price business-cycle model
 (SPBC), and run a number of basic and more advanced experiments to
 illustrate typical tasks in practical model development and operation.
