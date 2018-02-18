@@ -16,7 +16,7 @@ These IRIS tutorials are collections of m-files and pdf files (created by publis
 ----
 ### General Modeling Topics
 
-[Simple Sticky Price Business Cycle Model](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model/archive/master.zip) \[[go to repo](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model)\]
+[&#8681;Simple Sticky Price Business Cycle Model](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model/archive/master.zip) \[[Open the Repository](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model)\]
 > In this tutorial, we build a simple sticky-price business-cycle model
 (SPBC), and run a number of basic and more advanced experiments to
 illustrate typical tasks in practical model development and operation.
@@ -28,7 +28,7 @@ forecasting.
 [OLG Model]()
 > Using some of the IRIS preparser language features, we create an overlapping generation model whose number of cohorts can be flexibly changed by a parameter. We analyze its steady-state properties and dynamic simulations.
 
-[Optimal Policy Models under Discretion and Commitment](https://github.com/IRIS-Solutions-Team/Tutorial-Optimal-Policy.git) \[[go to repo](https://github.com/IRIS-Solutions-Team/Tutorial-Optimal-Policy)\]
+[&#8681;Optimal Policy Models under Discretion and Commitment](https://github.com/IRIS-Solutions-Team/Tutorial-Optimal-Policy.git) \[[Open the Repository](https://github.com/IRIS-Solutions-Team/Tutorial-Optimal-Policy)\]
 > In this tutorial, we describe how to create two types of optimal policy
 model specifications based on a loss function, discretion and commitment,
 and run various types of experiments with models based on them. The
