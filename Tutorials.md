@@ -51,7 +51,7 @@ drawing policy frontiers to describe policy trade-offs.
 ### Time Series Analysis and Forecasting
 VAR, SVAR, BVAR, Panel VAR, VARX, FAVAR, X12/X13, HP
 
-[Introduction to VAR Modeling in IRIS](https://github.com/IRIS-Solutions-Team/Tutorial-Introduction-to-VARs/archive/master.zip) \[[open repo](https://github.com/IRIS-Solutions-Team/Tutorial-Introduction-to-VARs)\]
+[&#8681;Introduction to VAR Modeling in IRIS](https://github.com/IRIS-Solutions-Team/Tutorial-Introduction-to-VARs/archive/master.zip) \[[Open the Repository](https://github.com/IRIS-Solutions-Team/Tutorial-Introduction-to-VARs)\]
 > The tutorial is an introduction into VAR modeling in IRIS. We prepare data, estimate a reduced-form VAR, check its properties, and assess the sampling uncertainty by bootstrapping. We then produce conditional and unconditional forecasts, and show how to identify a structural VAR (SVAR).
 
 [VARs with Sign Restrictions]()
