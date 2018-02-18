@@ -19,7 +19,7 @@ These IRIS tutorials are collections of m-files and pdf files (created by publis
 [Simple Sticky Price Business Cycle Model](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model/archive/master.zip) by Jaromir Benes \[[open repo](https://github.com/IRIS-Solutions-Team/Tutorial-Simple-SPBC-Model)\]
 > We use a simple sticky-price business cycle model (SPBC) to illustrate a typical workflow in building and operating a small-scale DSGE for practical policy analysis and forecasting.
 
-[OLG Model]() by Jaromir Benes
+[OLG Model](https://github.com/IRIS-Solutions-Team/Tutorial-Optimal-Policy.git) by Jaromir Benes
 > Using some of the IRIS preparser language features, we create an overlapping generation model whose number of cohorts can be flexibly changed by a parameter. We analyze its steady-state properties and dynamic simulations.
 
 [Optimal Policy Models under Discretion and Commitment]() by Jaromir Benes
