@@ -28,7 +28,7 @@ forecasting.
 [OLG Model]()
 > Using some of the IRIS preparser language features, we create an overlapping generation model whose number of cohorts can be flexibly changed by a parameter. We analyze its steady-state properties and dynamic simulations.
 
-[&#8681;Optimal Policy Models under Discretion and Commitment](https://github.com/IRIS-Solutions-Team/Tutorial-Optimal-Policy.git) \[[Open the Repository](https://github.com/IRIS-Solutions-Team/Tutorial-Optimal-Policy)\]
+[&#8681;Optimal Policy Models under Discretion and Commitment](https://github.com/IRIS-Solutions-Team/Tutorial-Optimal-Policy/archive/master.zip) \[[Open the Repository](https://github.com/IRIS-Solutions-Team/Tutorial-Optimal-Policy)\]
 > In this tutorial, we describe how to create two types of optimal policy
 model specifications based on a loss function, discretion and commitment,
 and run various types of experiments with models based on them. The
@@ -38,6 +38,12 @@ drawing policy frontiers to describe policy trade-offs.
 
 [Equation-Selective Nonlinear Simulations]()
 > We simulate models in an equation-selective nonlinear mode (equivalent to perfect-foresight or stacked-time solution methods) and explain how anticipated and unanticipated shocks need to be treated in such simulations. We run a Kalman filter that uses a nonlinear prediction step based on the same simulate technique.
+
+[&#8681;Unit-Root Models](https://github.com/IRIS-Solutions-Team/Tutorial-Unit-Roots/archive/master.zip) \[[Open the Repository](https://github.com/IRIS-Solutions-Team/Tutorial-Unit-Roots)\]
+> In this tutorial, we show how to build and handle models with unit-root
+variables, such as balanced-growth path models. In IRIS, unit-root models
+do not need to be stationarized, and can be built, simulated and analyzed
+with the variables in their original levels.
 
 ----
 
