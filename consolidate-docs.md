@@ -5,7 +5,6 @@
 │   │   ├── +fromFred
 │   │   └── +fromIMF
 │   ├── @ExcelSheet
-│   ├── @NamedMatrix    <-- @namedmat
 │   ├── @Series   <-- @tseries, @TimeSubscriptable
 │   ├── @TimeSubscriptable --> @Series
 │   ├── @namedmat
@@ -18,7 +17,7 @@
 │   ├── @SystemProperty
 ├── Legacy
 │   ├── @grouping
-│   ├── @model  --> @Model
+│   ├── @model  --> ../StructuralModeling/@Model
 ├── Plugins
 │   └── +rephrase
 ├── Reporting
@@ -27,7 +26,7 @@
 │       └── @Chartpack
 ├── StructuralModeling
 │   ├── @Explanatory
-│   ├── @Model
+│   ├── @Model <-- ../Legacy/@model
 │   ├── @Plan
 │   └── Slang
 ├── TimeSeriesModeling
